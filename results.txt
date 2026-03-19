@@ -1,0 +1,671 @@
+=== x=0 y=0 z=2 irr=0 e=1 ===
+--- test0 ---
+Original vertices: 210
+Original edges: 212
+--- test21 (max) ---
+Original vertices: 311
+Original edges: 314
+
+=== x=0 y=0 z=2 irr=0 e=2 ===
+--- test0 ---
+Original vertices: 214
+Original edges: 218
+--- test21 (max) ---
+Original vertices: 315
+Original edges: 321
+
+=== x=0 y=0 z=2 irr=0 e=4 ===
+--- test0 ---
+Original vertices: 222
+Original edges: 230
+--- test21 (max) ---
+Original vertices: 323
+Original edges: 335
+
+=== x=0 y=0 z=2 irr=0 e=8 ===
+--- test0 ---
+Original vertices: 238
+Original edges: 254
+--- test21 (max) ---
+Original vertices: 339
+Original edges: 363
+
+=== x=0 y=0 z=2 irr=0 e=16 ===
+--- test0 ---
+Original vertices: 270
+Original edges: 302
+--- test21 (max) ---
+Original vertices: 371
+Original edges: 419
+
+=== x=0 y=0 z=2 irr=0 e=32 ===
+--- test0 ---
+Original vertices: 334
+Original edges: 398
+--- test21 (max) ---
+Original vertices: 435
+Original edges: 531
+
+=== x=0 y=0 z=2 irr=0 e=64 ===
+--- test0 ---
+Original vertices: 462
+Original edges: 590
+--- test21 (max) ---
+Original vertices: 563
+Original edges: 755
+
+=== x=0 y=0 z=2 irr=2 e=1 ===
+--- test0 ---
+Original vertices: 214
+Original edges: 220
+--- test21 (max) ---
+Original vertices: 317
+Original edges: 325
+
+=== x=0 y=0 z=2 irr=2 e=2 ===
+--- test0 ---
+Original vertices: 218
+Original edges: 226
+--- test21 (max) ---
+Original vertices: 321
+Original edges: 332
+
+=== x=0 y=0 z=2 irr=2 e=4 ===
+--- test0 ---
+Original vertices: 226
+Original edges: 238
+--- test21 (max) ---
+Original vertices: 329
+Original edges: 346
+
+=== x=0 y=0 z=2 irr=2 e=8 ===
+--- test0 ---
+Original vertices: 242
+Original edges: 262
+--- test21 (max) ---
+Original vertices: 345
+Original edges: 374
+
+=== x=0 y=0 z=2 irr=2 e=16 ===
+--- test0 ---
+Original vertices: 274
+Original edges: 310
+--- test21 (max) ---
+Original vertices: 377
+Original edges: 430
+
+=== x=0 y=0 z=2 irr=2 e=32 ===
+--- test0 ---
+Original vertices: 338
+Original edges: 406
+--- test21 (max) ---
+Original vertices: 441
+Original edges: 542
+
+=== x=0 y=0 z=2 irr=2 e=64 ===
+--- test0 ---
+Original vertices: 466
+Original edges: 598
+--- test21 (max) ---
+Original vertices: 569
+Original edges: 766
+
+=== x=0 y=0 z=2 irr=4 e=1 ===
+--- test0 ---
+Original vertices: 218
+Original edges: 228
+--- test21 (max) ---
+Original vertices: 323
+Original edges: 335
+
+=== x=0 y=0 z=2 irr=4 e=2 ===
+--- test0 ---
+Original vertices: 222
+Original edges: 234
+--- test21 (max) ---
+Original vertices: 327
+Original edges: 343
+
+=== x=0 y=0 z=2 irr=4 e=4 ===
+--- test0 ---
+Original vertices: 230
+Original edges: 246
+--- test21 (max) ---
+Original vertices: 335
+Original edges: 358
+
+=== x=0 y=0 z=2 irr=4 e=8 ===
+--- test0 ---
+Original vertices: 246
+Original edges: 270
+--- test21 (max) ---
+Original vertices: 351
+Original edges: 386
+
+=== x=0 y=0 z=2 irr=4 e=16 ===
+--- test0 ---
+Original vertices: 278
+Original edges: 318
+--- test21 (max) ---
+Original vertices: 383
+Original edges: 442
+
+=== x=0 y=0 z=2 irr=4 e=32 ===
+--- test0 ---
+Original vertices: 342
+Original edges: 414
+--- test21 (max) ---
+Original vertices: 447
+Original edges: 554
+
+=== x=0 y=0 z=2 irr=4 e=64 ===
+--- test0 ---
+Original vertices: 470
+Original edges: 606
+--- test21 (max) ---
+Original vertices: 575
+Original edges: 778
+
+=== x=0 y=0 z=2 irr=8 e=1 ===
+--- test0 ---
+Original vertices: 226
+Original edges: 244
+--- test21 (max) ---
+Original vertices: 335
+Original edges: 355
+
+=== x=0 y=0 z=2 irr=8 e=2 ===
+--- test0 ---
+Original vertices: 230
+Original edges: 250
+--- test21 (max) ---
+Original vertices: 339
+Original edges: 363
+
+=== x=0 y=0 z=2 irr=8 e=4 ===
+--- test0 ---
+Original vertices: 238
+Original edges: 262
+--- test21 (max) ---
+Original vertices: 347
+Original edges: 379
+
+=== x=0 y=0 z=2 irr=8 e=8 ===
+--- test0 ---
+Original vertices: 254
+Original edges: 286
+--- test21 (max) ---
+Original vertices: 363
+Original edges: 410
+
+=== x=0 y=0 z=2 irr=8 e=16 ===
+--- test0 ---
+Original vertices: 286
+Original edges: 334
+--- test21 (max) ---
+Original vertices: 395
+Original edges: 466
+
+=== x=0 y=0 z=2 irr=8 e=32 ===
+--- test0 ---
+Original vertices: 350
+Original edges: 430
+--- test21 (max) ---
+Original vertices: 459
+Original edges: 578
+
+=== x=0 y=0 z=2 irr=8 e=64 ===
+--- test0 ---
+Original vertices: 478
+Original edges: 622
+--- test21 (max) ---
+Original vertices: 587
+Original edges: 802
+
+=== x=0 y=0 z=2 irr=16 e=1 ===
+--- test0 ---
+Original vertices: 242
+Original edges: 276
+--- test21 (max) ---
+Original vertices: 359
+Original edges: 395
+
+=== x=0 y=0 z=2 irr=16 e=2 ===
+--- test0 ---
+Original vertices: 246
+Original edges: 282
+--- test21 (max) ---
+Original vertices: 363
+Original edges: 403
+
+=== x=0 y=0 z=2 irr=16 e=4 ===
+--- test0 ---
+Original vertices: 254
+Original edges: 294
+--- test21 (max) ---
+Original vertices: 371
+Original edges: 419
+
+=== x=0 y=0 z=2 irr=16 e=8 ===
+--- test0 ---
+Original vertices: 270
+Original edges: 318
+--- test21 (max) ---
+Original vertices: 387
+Original edges: 451
+
+=== x=0 y=0 z=2 irr=16 e=16 ===
+--- test0 ---
+Original vertices: 302
+Original edges: 366
+--- test21 (max) ---
+Original vertices: 419
+Original edges: 514
+
+=== x=0 y=0 z=2 irr=16 e=32 ===
+--- test0 ---
+Original vertices: 366
+Original edges: 462
+--- test21 (max) ---
+Original vertices: 483
+Original edges: 626
+
+=== x=0 y=0 z=2 irr=16 e=64 ===
+--- test0 ---
+Original vertices: 494
+Original edges: 654
+--- test21 (max) ---
+Original vertices: 611
+Original edges: 850
+
+=== x=0 y=0 z=2 irr=32 e=1 ===
+--- test0 ---
+Original vertices: 274
+Original edges: 340
+--- test21 (max) ---
+Original vertices: 407
+Original edges: 475
+
+=== x=0 y=0 z=2 irr=32 e=2 ===
+--- test0 ---
+Original vertices: 278
+Original edges: 346
+--- test21 (max) ---
+Original vertices: 411
+Original edges: 483
+
+=== x=0 y=0 z=2 irr=32 e=4 ===
+--- test0 ---
+Original vertices: 286
+Original edges: 358
+--- test21 (max) ---
+Original vertices: 419
+Original edges: 499
+
+=== x=0 y=0 z=2 irr=32 e=8 ===
+--- test0 ---
+Original vertices: 302
+Original edges: 382
+--- test21 (max) ---
+Original vertices: 435
+Original edges: 531
+
+=== x=0 y=0 z=2 irr=32 e=16 ===
+--- test0 ---
+Original vertices: 334
+Original edges: 430
+--- test21 (max) ---
+Original vertices: 467
+Original edges: 595
+
+=== x=0 y=0 z=2 irr=32 e=32 ===
+--- test0 ---
+Original vertices: 398
+Original edges: 526
+--- test21 (max) ---
+Original vertices: 531
+Original edges: 722
+
+=== x=0 y=0 z=2 irr=32 e=64 ===
+--- test0 ---
+Original vertices: 526
+Original edges: 718
+--- test21 (max) ---
+Original vertices: 659
+Original edges: 946
+
+=== x=0 y=0 z=2 irr=64 e=1 ===
+--- test0 ---
+Original vertices: 338
+Original edges: 468
+--- test22 (max) ---
+Original vertices: 503
+Original edges: 635
+
+=== x=0 y=0 z=2 irr=64 e=2 ===
+--- test0 ---
+Original vertices: 342
+Original edges: 474
+--- test22 (max) ---
+Original vertices: 507
+Original edges: 643
+
+=== x=0 y=0 z=2 irr=64 e=4 ===
+--- test0 ---
+Original vertices: 350
+Original edges: 486
+--- test22 (max) ---
+Original vertices: 515
+Original edges: 659
+
+=== x=0 y=0 z=2 irr=64 e=8 ===
+--- test0 ---
+Original vertices: 366
+Original edges: 510
+--- test22 (max) ---
+Original vertices: 531
+Original edges: 691
+
+=== x=0 y=0 z=2 irr=64 e=16 ===
+--- test0 ---
+Original vertices: 398
+Original edges: 558
+--- test22 (max) ---
+Original vertices: 563
+Original edges: 755
+
+=== x=0 y=0 z=2 irr=64 e=32 ===
+--- test0 ---
+Original vertices: 462
+Original edges: 654
+--- test22 (max) ---
+Original vertices: 627
+Original edges: 883
+
+=== x=0 y=0 z=2 irr=64 e=64 ===
+--- test0 ---
+Original vertices: 590
+Original edges: 846
+--- test22 (max) ---
+Original vertices: 755
+Original edges: 1138
+
+=== x=0 y=2 z=2 irr=0 e=1 ===
+--- test0 ---
+Original vertices: 212
+Original edges: 216
+--- test21 (max) ---
+Original vertices: 313
+Original edges: 318
+
+=== x=0 y=2 z=2 irr=0 e=2 ===
+--- test0 ---
+Original vertices: 216
+Original edges: 222
+--- test21 (max) ---
+Original vertices: 317
+Original edges: 325
+
+=== x=0 y=2 z=2 irr=0 e=4 ===
+--- test0 ---
+Original vertices: 224
+Original edges: 234
+--- test21 (max) ---
+Original vertices: 325
+Original edges: 339
+
+=== x=0 y=2 z=2 irr=0 e=8 ===
+--- test0 ---
+Original vertices: 240
+Original edges: 258
+--- test21 (max) ---
+Original vertices: 341
+Original edges: 367
+
+=== x=0 y=2 z=2 irr=0 e=16 ===
+--- test0 ---
+Original vertices: 272
+Original edges: 306
+--- test21 (max) ---
+Original vertices: 373
+Original edges: 423
+
+=== x=0 y=2 z=2 irr=0 e=32 ===
+--- test0 ---
+Original vertices: 336
+Original edges: 402
+--- test21 (max) ---
+Original vertices: 437
+Original edges: 535
+
+=== x=0 y=2 z=2 irr=0 e=64 ===
+--- test0 ---
+Original vertices: 464
+Original edges: 594
+--- test21 (max) ---
+Original vertices: 565
+Original edges: 759
+
+=== x=0 y=2 z=2 irr=2 e=1 ===
+--- test0 ---
+Original vertices: 216
+Original edges: 224
+--- test21 (max) ---
+Original vertices: 319
+Original edges: 329
+
+=== x=0 y=2 z=2 irr=2 e=2 ===
+--- test0 ---
+Original vertices: 220
+Original edges: 230
+--- test21 (max) ---
+Original vertices: 323
+Original edges: 336
+
+=== x=0 y=2 z=2 irr=2 e=4 ===
+--- test0 ---
+Original vertices: 228
+Original edges: 242
+--- test21 (max) ---
+Original vertices: 331
+Original edges: 350
+
+=== x=0 y=2 z=2 irr=2 e=8 ===
+--- test0 ---
+Original vertices: 244
+Original edges: 266
+--- test21 (max) ---
+Original vertices: 347
+Original edges: 378
+
+=== x=0 y=2 z=2 irr=2 e=16 ===
+--- test0 ---
+Original vertices: 276
+Original edges: 314
+--- test21 (max) ---
+Original vertices: 379
+Original edges: 434
+
+=== x=0 y=2 z=2 irr=2 e=32 ===
+--- test0 ---
+Original vertices: 340
+Original edges: 410
+--- test21 (max) ---
+Original vertices: 443
+Original edges: 546
+
+=== x=0 y=2 z=2 irr=2 e=64 ===
+--- test0 ---
+Original vertices: 468
+Original edges: 602
+--- test21 (max) ---
+Original vertices: 571
+Original edges: 770
+
+=== x=0 y=2 z=2 irr=4 e=1 ===
+--- test0 ---
+Original vertices: 220
+Original edges: 232
+--- test21 (max) ---
+Original vertices: 325
+Original edges: 339
+
+=== x=0 y=2 z=2 irr=4 e=2 ===
+--- test0 ---
+Original vertices: 224
+Original edges: 238
+--- test21 (max) ---
+Original vertices: 329
+Original edges: 347
+
+=== x=0 y=2 z=2 irr=4 e=4 ===
+--- test0 ---
+Original vertices: 232
+Original edges: 250
+--- test21 (max) ---
+Original vertices: 337
+Original edges: 362
+
+=== x=0 y=2 z=2 irr=4 e=8 ===
+--- test0 ---
+Original vertices: 248
+Original edges: 274
+--- test21 (max) ---
+Original vertices: 353
+Original edges: 390
+
+=== x=0 y=2 z=2 irr=4 e=16 ===
+--- test0 ---
+Original vertices: 280
+Original edges: 322
+--- test21 (max) ---
+Original vertices: 385
+Original edges: 446
+
+=== x=0 y=2 z=2 irr=4 e=32 ===
+--- test0 ---
+Original vertices: 344
+Original edges: 418
+--- test21 (max) ---
+Original vertices: 449
+Original edges: 558
+
+=== x=0 y=2 z=2 irr=4 e=64 ===
+--- test0 ---
+Original vertices: 472
+Original edges: 610
+--- test21 (max) ---
+Original vertices: 577
+Original edges: 782
+
+=== x=0 y=2 z=2 irr=8 e=1 ===
+--- test0 ---
+Original vertices: 228
+Original edges: 248
+--- test21 (max) ---
+Original vertices: 337
+Original edges: 359
+
+=== x=0 y=2 z=2 irr=8 e=2 ===
+--- test0 ---
+Original vertices: 232
+Original edges: 254
+--- test21 (max) ---
+Original vertices: 341
+Original edges: 367
+
+=== x=0 y=2 z=2 irr=8 e=4 ===
+--- test0 ---
+Original vertices: 240
+Original edges: 266
+--- test21 (max) ---
+Original vertices: 349
+Original edges: 383
+
+=== x=0 y=2 z=2 irr=8 e=8 ===
+--- test0 ---
+Original vertices: 256
+Original edges: 290
+--- test21 (max) ---
+Original vertices: 365
+Original edges: 414
+
+=== x=0 y=2 z=2 irr=8 e=16 ===
+--- test0 ---
+Original vertices: 288
+Original edges: 338
+--- test21 (max) ---
+Original vertices: 397
+Original edges: 470
+
+=== x=0 y=2 z=2 irr=8 e=32 ===
+--- test0 ---
+Original vertices: 352
+Original edges: 434
+--- test21 (max) ---
+Original vertices: 461
+Original edges: 582
+
+=== x=0 y=2 z=2 irr=8 e=64 ===
+--- test0 ---
+Original vertices: 480
+Original edges: 626
+--- test21 (max) ---
+Original vertices: 589
+Original edges: 806
+
+=== x=0 y=2 z=2 irr=16 e=1 ===
+--- test0 ---
+Original vertices: 244
+Original edges: 280
+--- test21 (max) ---
+Original vertices: 361
+Original edges: 399
+
+=== x=0 y=2 z=2 irr=16 e=2 ===
+--- test0 ---
+Original vertices: 248
+Original edges: 286
+--- test21 (max) ---
+Original vertices: 365
+Original edges: 407
+
+=== x=0 y=2 z=2 irr=16 e=4 ===
+--- test0 ---
+Original vertices: 256
+Original edges: 298
+--- test21 (max) ---
+Original vertices: 373
+Original edges: 423
+
+=== x=0 y=2 z=2 irr=16 e=8 ===
+--- test0 ---
+Original vertices: 272
+Original edges: 322
+--- test21 (max) ---
+Original vertices: 389
+Original edges: 455
+
+=== x=0 y=2 z=2 irr=16 e=16 ===
+--- test0 ---
+Original vertices: 304
+Original edges: 370
+--- test21 (max) ---
+Original vertices: 421
+Original edges: 518
+
+=== x=0 y=2 z=2 irr=16 e=32 ===
+--- test0 ---
+Original vertices: 368
+Original edges: 466
+--- test21 (max) ---
+Original vertices: 485
+Original edges: 630
+
+=== x=0 y=2 z=2 irr=16 e=64 ===
+--- test0 ---
+Original vertices: 496
+Original edges: 658
+--- test21 (max) ---
+
+=== x=0 y=2 z=2 irr=32 e=1 ===
